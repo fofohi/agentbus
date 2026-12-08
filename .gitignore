@@ -1,0 +1,7 @@
+work/
+*.exe
+*.log
+*.state.json
+config.json
+.env
+.env.*
